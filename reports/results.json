@@ -1,0 +1,18 @@
+{
+  "rows_raw": 50746,
+  "rows_after_cleaning": 50594,
+  "fraud_rate_after_cleaning": 0.0259,
+  "train_rows": 37945,
+  "cv_average_precision": {
+    "logistic_regression": 0.9,
+    "random_forest": 0.848
+  },
+  "best_model": "logistic_regression",
+  "threshold": 0.97,
+  "test_average_precision": 0.891,
+  "test_precision": 0.914,
+  "test_recall": 0.758,
+  "test_f1": 0.829,
+  "test_rows": 12649,
+  "test_fraud_rows": 310
+}
